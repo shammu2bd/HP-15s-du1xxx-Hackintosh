@@ -1,11 +1,18 @@
 # HP-15s-du1xxx-Hackintosh
 HP-15s-du1xxx Hackintosh working Opencore EFI with macOS 26 Tahoe
 - **Bootloader:** OpenCore 1.0.8
-- **macOS:** 26.7.1 Tahoe
+- **macOS:** 26.7.2 Tahoe
 
 <img src="Doc/macOS 26 Tahoe Hackintosh Screenshoot.jpg" width="900px" alt="macOS 26 Tahoe Hackintosh Screenshoot">
 
 # Changelog
+### Update: 08-Dec-2026
+- WiFi Driver Updated
+- WPA3 Personal implemented
+- Open Network connect Fixed
+- Mesh Capabilities Improved
+- TX rate, Noise level, MCS display info fixed
+- 802.11k Neighbor Reports & 802.11v BSS Transition Management implemented
 
 ### Update: 20-Oct-2026
 - Initial release
@@ -49,10 +56,8 @@ HP-15s-du1xxx Hackintosh working Opencore EFI with macOS 26 Tahoe
 - [x] Continuity Camera **(works only USB mode. will not work with wifi till now)**
 
 # Not WORKING:
-- [ ] Biult-in wifi has some issues
-  + WPA3 not works. WPA2/WPA3 mixed mode will work
-  + Upload speed sometimes drops
-  + Noise level not showing
+- [ ] Biult-in WiFi has some issues
+  + Hotspot from iOS device will not be connect
 - [ ] iPhone Mirroring
 - [ ] Airdrop
 - **Wait for the fix**
